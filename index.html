@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Farm to Plate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌱 Farm to Plate</h1>
+
+<!-- LOGIN -->
+<div id="login" class="container">
+<h2>Login</h2>
+<input id="loginEmail" placeholder="Email">
+<input id="loginPassword" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+<p onclick="show('register')">Register</p>
+</div>
+
+<!-- REGISTER -->
+<div id="register" class="container" style="display:none;">
+<h2>Register</h2>
+<input id="regName" placeholder="Name">
+<input id="regEmail" placeholder="Email">
+<input id="regPassword" type="password" placeholder="Password">
+<button onclick="register()">Register</button>
+<p onclick="show('login')">Back</p>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" style="display:none;">
+<h2>Products</h2>
+
+<div class="container">
+<input id="pname" placeholder="Product Name">
+<input id="price" placeholder="Price">
+<input id="farmer" placeholder="Farmer">
+<input id="farm" placeholder="Farm">
+<input id="location" placeholder="Location">
+
+<button onclick="addProduct()">Add Product</button>
+</div>
+
+<div id="products"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
